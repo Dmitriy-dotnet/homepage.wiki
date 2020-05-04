@@ -1,4 +1,4 @@
-# In this wiki I would like to introduce all videos been used in Trump Resume.
+# In this wiki I would like to introduce all videos been used in Trump Resume. So.. let's go!
 
 ## Donald Trump Victory Speech
 
