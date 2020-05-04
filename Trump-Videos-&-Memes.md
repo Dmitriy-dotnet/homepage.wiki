@@ -3,12 +3,11 @@
 ## Donald Trump Victory Speech
 
 ```
-           <li>
-             <p><small>2016</small></p>
-             <p> <a href="https://www.youtube.com/watch?v=Qsvy10D5rtc" target="_blank">
-                 Won election race</a> with 77 votes more than Clinton, yippe-kee-yay!</p>
-           </li>
-
+      <li>
+        <p><small>2016</small></p>
+        <p> <a href="https://www.youtube.com/watch?v=Qsvy10D5rtc" target="_blank">
+            Won election race</a> with 77 votes more than Clinton, yippe-kee-yay!</p>
+      </li>
 ```
 
 **As we all know, Trump is a president Of The United States. There is a historical moment he told me to add in his resume:**
@@ -19,13 +18,13 @@ https://www.youtube.com/watch?v=Qsvy10D5rtc
 ## Take a look inside the Trump Tower
 
 ```
-         <li>
-            <p><small>2001</small></p>
-             <p>
-               Completed <a href="https://www.youtube.com/watch?v=le2OF-oBUfM" target="_blank">Trump World Tower</a> 
-               and joined the Democratic Party
-             </p>
-          </li>
+    <li>
+       <p><small>2001</small></p>
+        <p>
+          Completed <a href="https://www.youtube.com/watch?v=le2OF-oBUfM" target="_blank">Trump World Tower</a> 
+          and joined the Democratic Party
+        </p>
+     </li>
 ```
 
 **One of the most famous buildings in the world belongs to my customer. So obviously it has a place in resume.**
